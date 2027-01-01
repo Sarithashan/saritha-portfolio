@@ -100,8 +100,30 @@ const openViewer = function (sources) {
 document.querySelectorAll(".story img").forEach(function (img) {
   img.addEventListener("click", function () { openViewer([img.src]); });
 });
+// the certificate pictures are big, so certs.js is fetched only when one is first clicked
+let certsLoading = null;
+const loadCerts = function () {
+  if (typeof CERTS !== "undefined") return Promise.resolve();
+  if (!certsLoading) {
+    certsLoading = new Promise(function (resolve, reject) {
+      const tag = document.createElement("script");
+      tag.src = "certs.js";
+      tag.onload = resolve;
+      tag.onerror = function () { certsLoading = null; reject(new Error("certs.js did not load")); };
+      document.head.appendChild(tag);
+    });
+  }
+  return certsLoading;
+};
 document.querySelectorAll("[data-cert]").forEach(function (row) {
-  row.addEventListener("click", function () { openViewer(CERTS[row.dataset.cert]); });
+  row.addEventListener("click", function () {
+    loadCerts().then(function () {
+      openViewer(CERTS[row.dataset.cert]);
+    }).catch(function () {
+      viewer.querySelector("#viewer-body").textContent = "The certificate could not be loaded. Please check your connection and try again.";
+      viewer.showModal();
+    });
+  });
   row.addEventListener("keydown", function (e) { if (e.key === "Enter") row.click(); });
 });
 document.getElementById("viewer-close").addEventListener("click", function () { viewer.close(); });
