@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Saritha Times</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Rozha+One&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== TOP BAR ========== -->
+  <header class="bar">
+    <span class="bar-left">Bengaluru, IN &middot; <span id="page-no">Page 1 of 4</span></span>
+    <a class="bar-title" href="#" data-goto="0">The Saritha Times</a>
+    <button class="menu-btn" id="menu-btn" aria-label="Open menu">&#9776;</button>
+  </header>
+
+  <!-- ========== FULL-SCREEN MENU ========== -->
+  <nav class="menu" id="menu" aria-label="Main menu">
+    <button class="menu-close" id="menu-close" aria-label="Close menu">&#10005;</button>
+    <ul>
+      <li><a href="#" data-goto="0">Index</a></li>
+      <li><a href="#" data-goto="1">Work</a></li>
+      <li><a href="#" data-goto="2">About</a></li>
+      <li><a href="#" data-goto="3">Puzzles and my inspiration <em>Page 4</em></a>
+          <a href="#" data-goto="3">Downloads</a></li>
+    </ul>
+    <p class="menu-foot">
+      <a href="https://github.com/Sarithashan" target="_blank" rel="noopener">GitHub</a> &bull;
+      <a href="https://www.linkedin.com/in/saritha-shanmugam-858706322/" target="_blank" rel="noopener">LinkedIn</a> &bull;
+      <a href="https://www.instagram.com/__xavieeee__/" target="_blank" rel="noopener">Instagram</a>
+    </p>
+  </nav>
+
+  <!-- ========== THE NEWSPAPER (4 pages that turn) ========== -->
+  <main class="book" id="book">
+
+    <!-- ---------- PAGE 1: FRONT PAGE ---------- -->
+    <section class="page">
+      <p class="edition"><span id="today"></span> &middot; Vol. I, No. 1 &middot; The AI &amp; ML Edition &middot; Price: one coffee chat</p>
+
+      <h1 class="hero-name">
+        <span class="inverse">Saritha</span>
+        <span>Shanmugam</span>
+      </h1>
+
+      <div class="hero-grid">
+        <figure class="portrait">
+          <div class="print">
+            <img src="portrait.png" alt="Printed halftone portrait of Saritha Shanmugam">
+          </div>
+          <figcaption>Our correspondent, filing from Bengaluru</figcaption>
+        </figure>
+
+        <div class="lede">
+          <h2>Student builds models that read, reason and ship</h2>
+          <p class="dropcap">B.Tech Computer Science (AI &amp; ML) student with hands-on experience building, training and evaluating machine learning and deep learning models, from predictive modeling and NLP to sequence models and agentic AI.</p>
+          <p class="tip"><b>TIP!</b> Use the button in the corner to turn the page.</p>
+        </div>
+
+        <aside class="stamp" aria-label="CGPA 8.8">
+          <span>CGPA</span>
+          <strong>8.8</strong>
+          <small>Jain University</small>
+        </aside>
+      </div>
+      <div class="feature">
+        <h2>About the correspondent</h2>
+        <p class="kicker">From classroom to code: a third-year student sets her sights on AI and ML engineering</p>
+        <div class="columns">
+          <p class="dropcap">I am currently pursuing my third year of B.Tech in Computer Science and Engineering (Artificial Intelligence &amp; Machine Learning).</p>
+          <h3>What I follow</h3>
+          <p>My primary interests include <mark class="hl">Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision</mark>. I enjoy exploring how AI technologies can solve real-world problems through practical applications.</p>
+          <blockquote>&ldquo;Solve real-world problems through practical applications.&rdquo;</blockquote>
+          <h3>In the field</h3>
+          <p>I have gained hands-on experience through internships involving <mark class="hl">Data Engineering, AI Integration, and Web Development</mark>, where I explored technologies and worked on practical development tasks.</p>
+          <h3>On the desk</h3>
+          <p>I have also worked on projects involving Machine Learning models, Computer Vision, NLP, and AI-powered applications.</p>
+          <h3>Next edition</h3>
+          <p>Currently, I am strengthening my programming skills, exploring advanced AI concepts, and continuously improving my technical knowledge to grow as an AI/ML Engineer.</p>
+        </div>
+      </div>
+
+      <div class="strip">
+        <div><strong>3rd</strong><span>year of B.Tech CSE (AI &amp; ML)</span></div>
+        <div><strong>2</strong><span>internships, in data and in AI with web</span></div>
+        <div><strong>6</strong><span>Anthropic course certificates</span></div>
+      </div>
+
+      <div class="below">
+        <div class="box">
+          <h3>Inside this edition</h3>
+          <a href="#" data-goto="1">Featured work <em>Page 2</em></a>
+          <a href="#" data-goto="2">Experience and awards <em>Page 3</em></a>
+          <a href="#" data-goto="3">Puzzles and my inspiration <em>Page 4</em></a>
+          <a href="#" data-goto="3">Downloads and classifieds <em>Page 4</em></a>
+        </div>
+        <div class="box">
+          <h3>Did you know?</h3>
+          <p>Before it meant a machine, the word &ldquo;computer&rdquo; meant a person whose job was to do calculations.</p>
+          <p>Ada Lovelace published what is often called the first computer program in 1843.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- PAGE 2: WORK ---------- -->
+    <section class="page">
+      <div class="section-head">
+        <h2>Featured work!</h2>
+        <p>Six projects, from research papers to autonomous agents.</p>
+        <p class="tip"><b>TIP!</b> Click a spine to open the story.</p>
+      </div>
+
+      <div class="spines" id="spines">
+
+        <!-- project 1 -->
+        <article class="proj open">
+          <button class="spine"><span>ResearchMind AI</span><em>2026</em></button>
+          <div class="story">
+            <p class="tags"><span>NLP</span><span>Deep Learning</span></p>
+            <h3>ResearchMind AI</h3>
+            <p class="deck">An attention-based summarizer that rewrites research papers in fewer words.</p>
+            <p class="lead">Reading a full research paper takes time, and skimming can miss the point. ResearchMind AI takes a PDF and writes a short summary in new words, which is called <i>abstractive</i> summarization, instead of just copying sentences out of the paper.</p>
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzgwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjM4MCI+PGRlZnM+PHBhdHRlcm4gaWQ9ImgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9IiNkNmQwYzMiLz48bGluZSB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iNiIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjEuNCIvPjwvcGF0dGVybj48cGF0dGVybiBpZD0iZCIgd2lkdGg9IjQiIGhlaWdodD0iNCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcGF0dGVyblRyYW5zZm9ybT0icm90YXRlKC00NSkiPjxyZWN0IHdpZHRoPSI0IiBoZWlnaHQ9IjQiIGZpbGw9IiNkNmQwYzMiLz48bGluZSB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iNCIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuMiIvPjwvcGF0dGVybj48cGF0dGVybiBpZD0icyIgd2lkdGg9IjciIGhlaWdodD0iNyIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcGF0dGVyblRyYW5zZm9ybT0icm90YXRlKDApIj48cmVjdCB3aWR0aD0iNyIgaGVpZ2h0PSI3IiBmaWxsPSIjZDZkMGMzIi8+PGxpbmUgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjciIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI2MDAiIGhlaWdodD0iMzgwIiBmaWxsPSIjZDZkMGMzIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMCIgLz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iNTg0IiBoZWlnaHQ9IjM2NCIgZmlsbD0idXJsKCNzKSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjMiIC8+PHJlY3QgeD0iMTYiIHk9IjE2IiB3aWR0aD0iNTY4IiBoZWlnaHQ9IjM0OCIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjEiIC8+PHJlY3QgeD0iODIiIHk9IjQyIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjI2MCIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgLz48cmVjdCB4PSI3MiIgeT0iNTAiIHdpZHRoPSIxODAiIGhlaWdodD0iMjYwIiBmaWxsPSIjZDZkMGMzIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMi41IiAvPjxyZWN0IHg9IjYyIiB5PSI1OCIgd2lkdGg9IjE4MCIgaGVpZ2h0PSIyNjAiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiIC8+PHJlY3QgeD0iODAiIHk9Ijc4IiB3aWR0aD0iMTQyIiBoZWlnaHQ9IjE0IiBmaWxsPSIjMTYxNTEzIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMi41IiAvPjxwYXRoIGQ9Ik04MCAxMTBoMTQ0IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTgwIDEyNGgxMDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNODAgMTM4aDExNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik04MCAxNTJoMTIzIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTgwIDE2NmgxMzEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNODAgMTgwaDEzOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik04MCAxOTRoMTAyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTgwIDIwOGgxMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNODAgMjIyaDExOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik04MCAyMzZoMTI2IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTgwIDI1MGgxMzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNODAgMjY0aDE0MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik04MCAyNzhoMTA1IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTgwIDI5MmgxMTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIyMTUiIGN5PSIyMDUiIHI9IjYyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMTIiLz48Y2lyY2xlIGN4PSIyMTUiIGN5PSIyMDUiIHI9IjUzIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjE4NCIgeT0iMTg4IiB3aWR0aD0iNzAiIGhlaWdodD0iMTEiIGZpbGw9IiNjMjQxMWYiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIwIiAvPjxwYXRoIGQ9Ik0xNzggMTc2aDc2IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE4MiAyMTZoNzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTgyIDIzMGgzMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNTggMjUybDUyIDYwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNjIgMjUybDQ4IDU2IiBmaWxsPSJub25lIiBzdHJva2U9IiNkNmQwYzMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI1NSAxMTBDMzIwIDExMCAzMzAgMTkwIDM4OCAxNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MyNDExZiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNTUgMTk0QzMyMCAxOTQgMzMwIDE5MCAzODggMTgwIiBmaWxsPSJub25lIiBzdHJva2U9IiNjMjQxMWYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI1NSAyODBDMzIwIDI4MCAzMzAgMTkwIDM4OCAyMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MyNDExZiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjM5OCIgeT0iMTEyIiB3aWR0aD0iMTQyIiBoZWlnaHQ9IjE0OCIgZmlsbD0idXJsKCNkKSIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjAiIC8+PHJlY3QgeD0iMzg4IiB5PSIxMDIiIHdpZHRoPSIxNDIiIGhlaWdodD0iMTQ4IiBmaWxsPSIjZDZkMGMzIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMi41IiAvPjxyZWN0IHg9IjQwNiIgeT0iMTIwIiB3aWR0aD0iMTA2IiBoZWlnaHQ9IjExIiBmaWxsPSIjMTYxNTEzIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMi41IiAvPjxwYXRoIGQ9Ik00MDYgMTUyaDEwOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik00MDYgMTY3aDcxIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQwNiAxODJoNzkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNDA2IDE5N2g4NyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik00MDYgMjEyaDk1IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQwNiAyMjdoMTAzIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+" alt="ResearchMind AI illustration">
+            <div class="cols">
+              <div>
+                <h4>The problem</h4>
+                <p>Research papers are long and dense. A model that summarizes them has to understand the text and rephrase it, which is harder than picking the most important sentences.</p>
+                <p>There was a second question too: does attention really help, or would a plain RNN, LSTM or GRU do just as well? I wanted an honest comparison, not an assumption.</p>
+              </div>
+              <div>
+                <h4>How it works</h4>
+                <ol>
+                  <li><b>Extract:</b> PyMuPDF pulls the text out of each PDF.</li>
+                  <li><b>Tokenize:</b> a custom tokenizer turns words into numbers.</li>
+                  <li><b>Encode:</b> a bidirectional LSTM reads the paper forwards and backwards.</li>
+                  <li><b>Attend:</b> Bahdanau attention lets the decoder look back at the most relevant parts for every word it writes.</li>
+                  <li><b>Decode:</b> an LSTM decoder writes the summary one word at a time.</li>
+                  <li><b>Train:</b> teacher forcing and a masked loss, on a Colab GPU with 1,116 papers.</li>
+                </ol>
+              </div>
+              <div>
+                <h4>The result</h4>
+                <p>I trained RNN, LSTM, GRU and attention models under identical settings and scored them with validation loss and ROUGE against extractive baselines.</p>
+                <p>The attention model had the best ROUGE-L among the neural models (0.2032), but LSTM and GRU were close. So the honest takeaway is that attention helped only a little here. What it adds is visibility: the attention heatmap in the app shows which parts of the paper the model focused on.</p>
+                <p>The finished app is built in Streamlit, with PDF upload, the heatmap, a model comparison dashboard and document Q&amp;A using TF-IDF.</p>
+              </div>
+            </div>
+            <aside class="explainer">
+              <h5>Jargon buster</h5>
+              <p><b>Attention:</b> instead of squeezing a whole paper into one fixed summary vector, the decoder scores every part of the input at each step and focuses on the useful ones.</p>
+              <p><b>Teacher forcing:</b> during training, the model is given the correct previous word instead of its own guess, which makes learning faster and more stable.</p>
+              <p><b>Masked loss:</b> sentences are padded to the same length, and the mask makes sure the padding does not count as a mistake.</p>
+              <p><b>ROUGE-L:</b> a score for how much a generated summary overlaps with a reference one, based on the longest matching sequence of words.</p>
+            </aside>
+            <a class="more" href="https://github.com/Sarithashan/ResearchMind-AI" target="_blank" rel="noopener">Read the code &rarr;</a>
+          </div>
+        </article>
+
+        <article class="proj">
+          <button class="spine"><span>ProactiCode</span><em>2026</em></button>
+          <div class="story">
+            <p class="tags"><span>Research in progress</span><span>Python</span></p>
+            <h3>ProactiCode</h3>
+            <p class="deck">A proposed quality-aware AI code assistant for predicting and preventing technical debt.</p>
+            <p class="lead">AI assistants write code quickly, but speed can bring duplication, complexity and technical debt. ProactiCode is research in progress with co-author Saanvi Anup K.</p>
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzgwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjM4MCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzODAiIGZpbGw9IiNkNmQwYzMiLz48cmVjdCB4PSIxMCIgeT0iMTAiIHdpZHRoPSI1ODAiIGhlaWdodD0iMzYwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMyIvPjxkZWZzPjxwYXR0ZXJuIGlkPSJoIiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIiBwYXR0ZXJuVHJhbnNmb3JtPSJyb3RhdGUoNDUpIj48cGF0aCBkPSJNMCAwdjYiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L3BhdHRlcm4+PC9kZWZzPjxnIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjYwIiB5PSI2MCIgd2lkdGg9IjMyMCIgaGVpZ2h0PSIyNjAiLz48cGF0aCBkPSJNNjAgMTAwaDMyMCIvPjxjaXJjbGUgY3g9Ijg0IiBjeT0iODAiIHI9IjUiLz48Y2lyY2xlIGN4PSIxMDQiIGN5PSI4MCIgcj0iNSIvPjxwYXRoIGQ9Ik05MCAxMzVoMTIwTTEyMCAxNjVoMTcwTTEyMCAxOTVoOTBNMTUwIDIyNWgxNTBNMTIwIDI1NWgxMTBNOTAgMjg1aDcwIi8+PHBhdGggc3Ryb2tlPSIjYzI0MTFmIiBzdHJva2Utd2lkdGg9IjE0IiBvcGFjaXR5PSIuNiIgZD0iTTE1MCAyMjVoMTUwIi8+PHBhdGggZD0iTTQyNSAxNjVsNjUtMjUgNjUgMjVxMCAxMTAtNjUgMTQ1cS02NS0zNS02NS0xNDV6IiBmaWxsPSJ1cmwoI2gpIi8+PHBhdGggc3Ryb2tlPSIjYzI0MTFmIiBzdHJva2Utd2lkdGg9IjEyIiBkPSJNNDYyIDIxNWwyMiAyNCAzNi00NiIvPjwvZz48L3N2Zz4=" alt="ProactiCode illustration">
+            <div class="cols"><div><h4>The problem</h4><p>Fast, AI-written code still needs to be correct, readable and secure.</p></div><div><h4>The proposal</h4><p><mark class="hl">Analyse, score the risk, explain, then test</mark> each suggested fix.</p></div><div><h4>Status</h4><p>Proposed work. There are no results to report yet.</p></div></div>
+          </div>
+        </article>
+
+        <article class="proj">
+          <button class="spine"><span>Food Quality Inspection</span><em>2025</em></button>
+          <div class="story">
+            <p class="tags"><span>Computer Vision</span><span>CNN</span></p>
+            <h3>Food Quality Inspection</h3>
+            <p class="deck">Computer vision that checks food quality and freshness.</p>
+            <p class="lead">CNN models built with TensorFlow and OpenCV detect food quality and freshness in real time.</p>
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzgwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjM4MCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzODAiIGZpbGw9IiNkNmQwYzMiLz48cmVjdCB4PSIxMCIgeT0iMTAiIHdpZHRoPSI1ODAiIGhlaWdodD0iMzYwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMyIvPjxkZWZzPjxwYXR0ZXJuIGlkPSJoIiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIiBwYXR0ZXJuVHJhbnNmb3JtPSJyb3RhdGUoNDUpIj48cGF0aCBkPSJNMCAwdjYiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L3BhdHRlcm4+PC9kZWZzPjxnIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zMDAgMTMwQzI1MCA4MCAxNzAgMTEwIDE3NSAyMDBDMTgwIDI4MCAyNTAgMzQwIDMwMCAzMDVDMzUwIDM0MCA0MjAgMjgwIDQyNSAyMDBDNDMwIDExMCAzNTAgODAgMzAwIDEzMHoiIGZpbGw9InVybCgjaCkiLz48cGF0aCBkPSJNMzAwIDEzMHEtNS00NSAyNS03ME0zMTggOTJxNDUtNDUgNzUtMTBxLTQwIDM1LTc1IDEweiIvPjxwYXRoIHN0cm9rZT0iI2MyNDExZiIgc3Ryb2tlLXdpZHRoPSI3IiBkPSJNMTQwIDEwMFY1NWg1ME00MTAgNTVoNTB2NDVNNDYwIDI5NXY0NWgtNTBNMTkwIDM0MGgtNTB2LTQ1Ii8+PGNpcmNsZSBjeD0iNTAwIiBjeT0iMTkwIiByPSIzOCIgZmlsbD0iI2MyNDExZiIvPjxwYXRoIHN0cm9rZT0iI2Q2ZDBjMyIgc3Ryb2tlLXdpZHRoPSI4IiBkPSJNNDgyIDE5MGwxMyAxNCAyNC0yOCIvPjxwYXRoIGQ9Ik01MCAxNTBoNjBNNTAgMTkwaDQ1TTUwIDIzMGg2MCIvPjwvZz48L3N2Zz4=" alt="Food Quality Inspection illustration">
+            <div class="cols"><div><h4>The work</h4><p>Trained and validated CNN models, with a preprocessing and image augmentation pipeline.</p></div><div><h4>The result</h4><p><mark class="hl">95% accuracy</mark> in quality and freshness detection.</p></div><div><h4>Why it matters</h4><p>More consistent and reliable than manual inspection.</p></div></div>
+          </div>
+        </article>
+
+        <!-- project 2 -->
+        <article class="proj">
+          <button class="spine"><span>DataSense AI</span><em>2025</em></button>
+          <div class="story">
+            <p class="tags"><span>Agentic AI</span><span>Data Science</span></p>
+            <h3>DataSense AI</h3>
+            <p class="deck">An autonomous data science agent that you talk to in plain English.</p>
+            <p class="lead">Anyone holding a spreadsheet asks the same things: what is in this data, what can be predicted from it, and how good is the prediction? DataSense AI lets you upload a dataset and ask those questions in plain language, while an AI agent does the work.</p>
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzgwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjM4MCI+PGRlZnM+PHBhdHRlcm4gaWQ9ImgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9IiNkNmQwYzMiLz48bGluZSB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iNiIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjEuNCIvPjwvcGF0dGVybj48cGF0dGVybiBpZD0iZCIgd2lkdGg9IjQiIGhlaWdodD0iNCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcGF0dGVyblRyYW5zZm9ybT0icm90YXRlKC00NSkiPjxyZWN0IHdpZHRoPSI0IiBoZWlnaHQ9IjQiIGZpbGw9IiNkNmQwYzMiLz48bGluZSB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iNCIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuMiIvPjwvcGF0dGVybj48cGF0dGVybiBpZD0icyIgd2lkdGg9IjciIGhlaWdodD0iNyIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcGF0dGVyblRyYW5zZm9ybT0icm90YXRlKDApIj48cmVjdCB3aWR0aD0iNyIgaGVpZ2h0PSI3IiBmaWxsPSIjZDZkMGMzIi8+PGxpbmUgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjciIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI2MDAiIGhlaWdodD0iMzgwIiBmaWxsPSIjZDZkMGMzIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMCIgLz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iNTg0IiBoZWlnaHQ9IjM2NCIgZmlsbD0idXJsKCNzKSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjMiIC8+PHJlY3QgeD0iMTYiIHk9IjE2IiB3aWR0aD0iNTY4IiBoZWlnaHQ9IjM0OCIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjEiIC8+PHBhdGggZD0iTTMwMCAxOTZMMzAwIDcyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMzA1IiBjeT0iNzciIHI9IjQ0IiBmaWxsPSJ1cmwoI2QpIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMCIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjcyIiByPSI0NCIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0zMDAgMTk2TDQ4NiAxNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI0OTEiIGN5PSIxNjUiIHI9IjQ0IiBmaWxsPSJ1cmwoI2QpIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMCIvPjxjaXJjbGUgY3g9IjQ4NiIgY3k9IjE2MCIgcj0iNDQiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzAwIDE5Nkw0MjAgMzA2IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNDI1IiBjeT0iMzExIiByPSI0NCIgZmlsbD0idXJsKCNkKSIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjAiLz48Y2lyY2xlIGN4PSI0MjAiIGN5PSIzMDYiIHI9IjQ0IiBmaWxsPSIjZDZkMGMzIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTMwMCAxOTZMMTgwIDMwNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjE4NSIgY3k9IjMxMSIgcj0iNDQiIGZpbGw9InVybCgjZCkiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIwIi8+PGNpcmNsZSBjeD0iMTgwIiBjeT0iMzA2IiByPSI0NCIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0zMDAgMTk2TDExNCAxNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIxMTkiIGN5PSIxNjUiIHI9IjQ0IiBmaWxsPSJ1cmwoI2QpIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMCIvPjxjaXJjbGUgY3g9IjExNCIgY3k9IjE2MCIgcj0iNDQiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSIzMDAiIGN5PSIxOTYiIHI9IjY2IiBmaWxsPSJ1cmwoI2gpIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTk2IiByPSI0NiIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yNzIgMTgwaDU2djMwaC0zMGwtMTQgMTR2LTE0aC0xMnoiIGZpbGw9IiMxNjE1MTMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjI4NiIgY3k9IjE5NSIgcj0iNCIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjE5NSIgcj0iNCIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9IjMxNCIgY3k9IjE5NSIgcj0iNCIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9IjI5NCIgY3k9IjY2IiByPSIxOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0zMDcgNzlsMTQgMTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNTA0IDE2MEw1MTMgMTYwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQ5OSAxNzNMNTA1IDE3OSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik00ODYgMTc4TDQ4NiAxODciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNDczIDE3M0w0NjcgMTc5IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQ2OCAxNjBMNDU5IDE2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik00NzMgMTQ3TDQ2NyAxNDEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNDg2IDE0Mkw0ODYgMTMzIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQ5OSAxNDdMNTA1IDE0MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjQ4NiIgY3k9IjE2MCIgcj0iMTkiIGZpbGw9InVybCgjaCkiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI0ODYiIGN5PSIxNjAiIHI9IjciIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNNDAwIDMwOGwxMyAxNCAyNy0zMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzI0MTFmIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjE1NiIgeT0iMzA2IiB3aWR0aD0iMTIiIGhlaWdodD0iMTgiIGZpbGw9IiMxNjE1MTMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiIC8+PHJlY3QgeD0iMTc0IiB5PSIyOTAiIHdpZHRoPSIxMiIgaGVpZ2h0PSIzNCIgZmlsbD0iI2MyNDExZiIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgLz48cmVjdCB4PSIxOTIiIHk9IjI3OCIgd2lkdGg9IjEyIiBoZWlnaHQ9IjQ2IiBmaWxsPSIjMTYxNTEzIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMi41IiAvPjxyZWN0IHg9IjkyIiB5PSIxMzgiIHdpZHRoPSI0NCIgaGVpZ2h0PSI0MCIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgLz48cGF0aCBkPSJNMTAwIDE1MGgzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMDAgMTYwaC03IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTEwMCAxNzBoMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==" alt="DataSense AI illustration">
+            <div class="cols">
+              <div>
+                <h4>The problem</h4>
+                <p>A normal data science workflow needs code for every step: inspect, clean, train, evaluate, plot. A chatbot that can only talk cannot run any of it.</p>
+                <p>The idea was an <i>agent</i>: a language model that can choose and run real tools, then explain what happened.</p>
+              </div>
+              <div>
+                <h4>How it works</h4>
+                <ol>
+                  <li><b>Upload:</b> any dataset, with no setup.</li>
+                  <li><b>Ask:</b> you type what you want in natural language.</li>
+                  <li><b>Decide:</b> the LLM picks which of 5 tools to call: profiling, training, evaluation, visualization or explanation.</li>
+                  <li><b>Prepare:</b> missing values, encoding and statistics are handled automatically.</li>
+                  <li><b>Train:</b> a Logistic Regression pipeline is built on the data.</li>
+                  <li><b>Explain:</b> the results come back in plain language.</li>
+                </ol>
+              </div>
+              <div>
+                <h4>The result</h4>
+                <p>The pipeline reached <mark class="hl">81% test accuracy</mark>, and the app runs live on Streamlit Cloud with GitHub auto-redeploy.</p>
+                <p>Going live brought real problems that a demo never shows. I fixed a thread-safety bug and handled 429 and 503 API errors with retry logic and a fallback to another provider, so the app keeps working when one model service is busy.</p>
+              </div>
+            </div>
+            <aside class="explainer">
+              <h5>Jargon buster</h5>
+              <p><b>Tool calling:</b> the model does not run code itself. It names a function and its inputs, and the program runs that function and returns the answer.</p>
+              <p><b>429 and 503:</b> 429 means "too many requests", and 503 means "service unavailable". Both are temporary.</p>
+              <p><b>Retry and fallback:</b> try again after a short wait, and if the service is still down, switch to a different provider.</p>
+            </aside>
+          </div>
+        </article>
+
+        <!-- project 3 -->
+        <article class="proj">
+          <button class="spine"><span>Heart Attack Risk</span><em>2024</em></button>
+          <div class="story">
+            <p class="tags"><span>Machine Learning</span><span>Group project</span></p>
+            <h3>Heart Attack Risk Prediction</h3>
+            <p class="deck">Risk as a probability, to support healthcare decisions.</p>
+            <p class="lead">For a health decision, a plain yes or no is not very helpful. This group project predicts heart attack risk as a probability, so a person or a doctor can see how likely the risk is instead of getting a single label.</p>
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzgwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjM4MCI+PGRlZnM+PHBhdHRlcm4gaWQ9ImgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9IiNkNmQwYzMiLz48bGluZSB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iNiIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjEuNCIvPjwvcGF0dGVybj48cGF0dGVybiBpZD0iZCIgd2lkdGg9IjQiIGhlaWdodD0iNCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcGF0dGVyblRyYW5zZm9ybT0icm90YXRlKC00NSkiPjxyZWN0IHdpZHRoPSI0IiBoZWlnaHQ9IjQiIGZpbGw9IiNkNmQwYzMiLz48bGluZSB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iNCIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuMiIvPjwvcGF0dGVybj48cGF0dGVybiBpZD0icyIgd2lkdGg9IjciIGhlaWdodD0iNyIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcGF0dGVyblRyYW5zZm9ybT0icm90YXRlKDApIj48cmVjdCB3aWR0aD0iNyIgaGVpZ2h0PSI3IiBmaWxsPSIjZDZkMGMzIi8+PGxpbmUgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjciIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI2MDAiIGhlaWdodD0iMzgwIiBmaWxsPSIjZDZkMGMzIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMCIgLz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iNTg0IiBoZWlnaHQ9IjM2NCIgZmlsbD0idXJsKCNzKSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjMiIC8+PHJlY3QgeD0iMTYiIHk9IjE2IiB3aWR0aD0iNTY4IiBoZWlnaHQ9IjM0OCIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjEiIC8+PHBhdGggZD0iTTIxMCAzMThDMTMwIDI2MiA4MiAyMTQgODggMTUyQzk0IDkyIDE3MiA3NiAyMTAgMTM0QzI0OCA3NiAzMjYgOTIgMzMyIDE1MkMzMzggMjE0IDI5MCAyNjIgMjEwIDMxOHoiIGZpbGw9InVybCgjZCkiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0xMCwtNikiPjxwYXRoIGQ9Ik0yMTAgMzE4QzEzMCAyNjIgODIgMjE0IDg4IDE1MkM5NCA5MiAxNzIgNzYgMjEwIDEzNEMyNDggNzYgMzI2IDkyIDMzMiAxNTJDMzM4IDIxNCAyOTAgMjYyIDIxMCAzMTh6IiBmaWxsPSJ1cmwoI2gpIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9nPjxwYXRoIGQ9Ik0xMTUgMTUwYzQtMjggMzAtNDIgNTItMzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q2ZDBjMyIgc3Ryb2tlLXdpZHRoPSI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMjEwaDkybDE2LTIyIDE4IDQwIDI2LTEwNiAyOCAxNTAgMjItODQgMTYgMjJoNDZsMTQtMjAgMjAgMjBoNjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q2ZDBjMyIgc3Ryb2tlLXdpZHRoPSIxMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMwIDIxMGg5MmwxNi0yMiAxOCA0MCAyNi0xMDYgMjggMTUwIDIyLTg0IDE2IDIyaDQ2bDE0LTIwIDIwIDIwaDY2IiBmaWxsPSJub25lIiBzdHJva2U9IiNjMjQxMWYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM5NCAyNTJhNzYgNzYgMCAwIDEgMTUyIDB6IiBmaWxsPSJ1cmwoI3MpIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNDI0IDI1MmE0NiA0NiAwIDAgMSA5MiAweiIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQwNCAyNTJMMzk0IDI1MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQwNyAyMzJMMzk4IDIyOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQxNyAyMTNMNDA5IDIwNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQzMSAxOTlMNDI1IDE5MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQ1MCAxODlMNDQ3IDE4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQ3MCAxODZMNDcwIDE3NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQ5MCAxODlMNDkzIDE4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTUwOSAxOTlMNTE1IDE5MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTUyMyAyMTNMNTMxIDIwNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTUzMyAyMzJMNTQyIDIyOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTUzNiAyNTJMNTQ2IDI1MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQ3MCAyNTJsMzgtNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MyNDExZiIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI0NzAiIGN5PSIyNTIiIHI9IjkiIGZpbGw9IiMxNjE1MTMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNNDEwIDI4MmgxMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNDEwIDI5OGg4MyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik00MTAgMzE0aDkxIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+" alt="Heart Attack Risk Prediction illustration">
+            <div class="cols">
+              <div>
+                <h4>The problem</h4>
+                <p>Estimate a person's heart attack risk from health data, as a real-world decision-support problem. The tool should support a decision, not replace the doctor.</p>
+              </div>
+              <div>
+                <h4>How it works</h4>
+                <ol>
+                  <li><b>Clean:</b> fix missing and inconsistent values.</li>
+                  <li><b>Preprocess:</b> get the data into a form a model can use.</li>
+                  <li><b>Engineer features:</b> choose and shape the inputs that matter.</li>
+                  <li><b>Split:</b> keep a test set the model never sees in training.</li>
+                  <li><b>Model:</b> Logistic Regression in Scikit-learn outputs a probability.</li>
+                  <li><b>Evaluate:</b> precision, recall, F1-score and a confusion matrix.</li>
+                </ol>
+              </div>
+              <div>
+                <h4>The result</h4>
+                <p>A working model that returns risk as a probability, results visualized with Matplotlib, and a deployable interface for decision support.</p>
+                <p>My part was the full machine learning workflow, from cleaning the data to validating the model.</p>
+              </div>
+            </div>
+            <aside class="explainer">
+              <h5>Jargon buster</h5>
+              <p><b>Logistic Regression:</b> despite the name, it is a classifier. It squeezes a score into a number between 0 and 1, which we read as a probability.</p>
+              <p><b>Precision vs recall:</b> precision asks "of the people I flagged, how many were truly at risk?" Recall asks "of the people truly at risk, how many did I catch?" In health screening, missing a real case is usually the costlier mistake, so recall matters a lot.</p>
+              <p><b>Confusion matrix:</b> a small table of right and wrong predictions that shows what kind of mistakes the model makes.</p>
+            </aside>
+          </div>
+        </article>
+
+        <!-- project 4 -->
+        <article class="proj">
+          <button class="spine"><span>TPU Assistant</span><em>2024</em></button>
+          <div class="story">
+            <p class="tags"><span>NLP</span><span>JAX</span></p>
+            <h3>AI-Powered TPU Optimization Assistant</h3>
+            <p class="deck">A helper for engineers tuning their workloads on Google TPUs.</p>
+            <p class="lead">TPUs are Google's chips built for machine learning, but code only runs fast on them when it is written the right way. This assistant helps ML engineers get there, using natural-language questions and JAX techniques.</p>
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzgwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjM4MCI+PGRlZnM+PHBhdHRlcm4gaWQ9ImgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9IiNkNmQwYzMiLz48bGluZSB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iNiIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjEuNCIvPjwvcGF0dGVybj48cGF0dGVybiBpZD0iZCIgd2lkdGg9IjQiIGhlaWdodD0iNCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcGF0dGVyblRyYW5zZm9ybT0icm90YXRlKC00NSkiPjxyZWN0IHdpZHRoPSI0IiBoZWlnaHQ9IjQiIGZpbGw9IiNkNmQwYzMiLz48bGluZSB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iNCIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuMiIvPjwvcGF0dGVybj48cGF0dGVybiBpZD0icyIgd2lkdGg9IjciIGhlaWdodD0iNyIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcGF0dGVyblRyYW5zZm9ybT0icm90YXRlKDApIj48cmVjdCB3aWR0aD0iNyIgaGVpZ2h0PSI3IiBmaWxsPSIjZDZkMGMzIi8+PGxpbmUgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjciIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI2MDAiIGhlaWdodD0iMzgwIiBmaWxsPSIjZDZkMGMzIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMCIgLz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iNTg0IiBoZWlnaHQ9IjM2NCIgZmlsbD0idXJsKCNzKSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjMiIC8+PHJlY3QgeD0iMTYiIHk9IjE2IiB3aWR0aD0iNTY4IiBoZWlnaHQ9IjM0OCIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjEiIC8+PHBhdGggZD0iTTE4OCA3OHYtMzRNMTg4IDMwMnYzNE0xODggOTBoLTM0TTQxMiA5MGgzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMDggNzh2LTM0TTIwOCAzMDJ2MzRNMTg4IDExMGgtMzRNNDEyIDExMGgzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMjggNzh2LTM0TTIyOCAzMDJ2MzRNMTg4IDEzMGgtMzRNNDEyIDEzMGgzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNDggNzh2LTM0TTI0OCAzMDJ2MzRNMTg4IDE1MGgtMzRNNDEyIDE1MGgzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNjggNzh2LTM0TTI2OCAzMDJ2MzRNMTg4IDE3MGgtMzRNNDEyIDE3MGgzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yODggNzh2LTM0TTI4OCAzMDJ2MzRNMTg4IDE5MGgtMzRNNDEyIDE5MGgzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMDggNzh2LTM0TTMwOCAzMDJ2MzRNMTg4IDIxMGgtMzRNNDEyIDIxMGgzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMjggNzh2LTM0TTMyOCAzMDJ2MzRNMTg4IDIzMGgtMzRNNDEyIDIzMGgzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zNDggNzh2LTM0TTM0OCAzMDJ2MzRNMTg4IDI1MGgtMzRNNDEyIDI1MGgzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNTQgMTEwSDExMkw4NiA4M0g0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjQwIiBjeT0iODMiIHI9IjUiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNNDQ2IDExMEg0ODhMNTE0IDgzSDU2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzI0MTFmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik01NTAgNzZsMTIgNy0xMiA3IiBmaWxsPSJub25lIiBzdHJva2U9IiNjMjQxMWYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE1NCAxNTBIOTRMNjggMTM2SDQwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNDAiIGN5PSIxMzYiIHI9IjUiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNNDQ2IDE1MEg1MDZMNTMyIDEzNkg1NjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MyNDExZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNTUwIDEyOWwxMiA3LTEyIDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MyNDExZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTU0IDE5MEgxMTJMODYgMTkwSDQwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNDAiIGN5PSIxOTAiIHI9IjUiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNNDQ2IDE5MEg0ODhMNTE0IDE5MEg1NjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MyNDExZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNTUwIDE4M2wxMiA3LTEyIDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MyNDExZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTU0IDIzMEg5NEw2OCAyNDNINDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI0MCIgY3k9IjI0MyIgcj0iNSIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik00NDYgMjMwSDUwNkw1MzIgMjQzSDU2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzI0MTFmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik01NTAgMjM2bDEyIDctMTIgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzI0MTFmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNTQgMjcwSDExMkw4NiAyOTZINDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI0MCIgY3k9IjI5NiIgcj0iNSIgZmlsbD0iI2Q2ZDBjMyIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik00NDYgMjcwSDQ4OEw1MTQgMjk2SDU2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzI0MTFmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik01NTAgMjg5bDEyIDctMTIgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzI0MTFmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjE5OCIgeT0iODgiIHdpZHRoPSIyMjQiIGhlaWdodD0iMjI0IiBmaWxsPSJ1cmwoI2QpIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMCIgLz48cmVjdCB4PSIxODgiIHk9Ijc4IiB3aWR0aD0iMjI0IiBoZWlnaHQ9IjIyNCIgZmlsbD0idXJsKCNoKSIgc3Ryb2tlPSIjMTYxNTEzIiBzdHJva2Utd2lkdGg9IjQiIC8+PHJlY3QgeD0iMjEyIiB5PSIxMDIiIHdpZHRoPSIxNzYiIGhlaWdodD0iMTc2IiBmaWxsPSIjMTYxNTEzIiBzdHJva2U9IiMxNjE1MTMiIHN0cm9rZS13aWR0aD0iMi41IiAvPjxyZWN0IHg9IjIyMiIgeT0iMTEyIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNjMjQxMWYiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjIzNSIgY3k9IjEyNSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjIyMiIgeT0iMTQ0IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjIzNSIgY3k9IjE1NyIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjIyMiIgeT0iMTc2IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjIzNSIgY3k9IjE4OSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjIyMiIgeT0iMjA4IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjIzNSIgY3k9IjIyMSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjIyMiIgeT0iMjQwIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjIzNSIgY3k9IjI1MyIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjI1NCIgeT0iMTEyIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjI2NyIgY3k9IjEyNSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjI1NCIgeT0iMTQ0IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNjMjQxMWYiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjI2NyIgY3k9IjE1NyIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjI1NCIgeT0iMTc2IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjI2NyIgY3k9IjE4OSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjI1NCIgeT0iMjA4IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjI2NyIgY3k9IjIyMSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjI1NCIgeT0iMjQwIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjI2NyIgY3k9IjI1MyIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjI4NiIgeT0iMTEyIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjI5OSIgY3k9IjEyNSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjI4NiIgeT0iMTQ0IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjI5OSIgY3k9IjE1NyIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjI4NiIgeT0iMTc2IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNjMjQxMWYiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjI5OSIgY3k9IjE4OSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjI4NiIgeT0iMjA4IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjI5OSIgY3k9IjIyMSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjI4NiIgeT0iMjQwIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjI5OSIgY3k9IjI1MyIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjMxOCIgeT0iMTEyIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjMzMSIgY3k9IjEyNSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjMxOCIgeT0iMTQ0IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjMzMSIgY3k9IjE1NyIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjMxOCIgeT0iMTc2IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjMzMSIgY3k9IjE4OSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjMxOCIgeT0iMjA4IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNjMjQxMWYiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjMzMSIgY3k9IjIyMSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjMxOCIgeT0iMjQwIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjMzMSIgY3k9IjI1MyIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjM1MCIgeT0iMTEyIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjM2MyIgY3k9IjEyNSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjM1MCIgeT0iMTQ0IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjM2MyIgY3k9IjE1NyIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjM1MCIgeT0iMTc2IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjM2MyIgY3k9IjE4OSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjM1MCIgeT0iMjA4IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNkNmQwYzMiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjM2MyIgY3k9IjIyMSIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjM1MCIgeT0iMjQwIiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9IiNjMjQxMWYiIHN0cm9rZT0iIzE2MTUxMyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjxjaXJjbGUgY3g9IjM2MyIgY3k9IjI1MyIgcj0iNCIgZmlsbD0iIzE2MTUxMyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjIuNSIvPjwvc3ZnPg==" alt="TPU assistant illustration">
+            <div class="cols">
+              <div>
+                <h4>The problem</h4>
+                <p>Optimizing a workload for an accelerator takes specialist knowledge. An engineer who is new to TPUs can lose a lot of time guessing what to change.</p>
+              </div>
+              <div>
+                <h4>How it works</h4>
+                <ol>
+                  <li><b>Parse:</b> the assistant reads the engineer's prompt and works out what they are asking.</li>
+                  <li><b>Connect:</b> an API layer links the assistant to the rest of the system.</li>
+                  <li><b>Optimize:</b> JIT compilation, vectorization and performance tuning make the model execute efficiently.</li>
+                </ol>
+              </div>
+              <div>
+                <h4>The result</h4>
+                <p>Integrating prompt parsing with the API layer improved throughput and reduced latency.</p>
+              </div>
+            </div>
+            <aside class="explainer">
+              <h5>Jargon buster</h5>
+              <p><b>JIT compilation:</b> "just in time". The code is compiled once into fast machine instructions and then reused.</p>
+              <p><b>Vectorization:</b> doing one operation on a whole batch at once instead of looping item by item, which suits TPUs well.</p>
+              <p><b>Throughput vs latency:</b> throughput is how much work gets done per second, and latency is how long one request waits.</p>
+            </aside>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ---------- PAGE 3: ABOUT + AWARDS ---------- -->
+    <section class="page about">
+      <h2 class="inverse block-head">About me</h2>
+
+      <p class="big">&#10006;&#10006;&#10006; Bengaluru-based AI &amp; ML student who likes turning messy data into models that work, and explaining the results clearly.</p>
+
+      <div class="cards">
+        <div class="card">
+          <h4>Education</h4>
+          <p><b>B.Tech CSE (AI &amp; ML)</b>, Jain Deemed-to-be University. CGPA 8.8. Aug 2024 to present.</p>
+          <p><b>12th, Bio-Maths:</b> 84% (2024).<br><b>10th, Science:</b> 81% (2022).</p>
+        </div>
+        <div class="card">
+          <h4>Experience</h4>
+          <p><b>Data Engineer (Intern)</b>, Mactores Cognition. June 2026, 3 months. Data pipelines and analytics workflows.</p>
+          <p><b>AI Integration &amp; Web Development Intern</b>, SK Natural Farm. 29/06/2026 to 10/08/2026. Startup India initiative.</p>
+        </div>
+        <div class="card">
+          <h4>Toolbox</h4>
+          <p class="marks"><mark>Python</mark> <mark>SQL</mark> <mark>TensorFlow / Keras</mark> <mark>JAX</mark> <mark>Scikit-learn</mark> <mark>NLP</mark> <mark>LangChain</mark> <mark>Streamlit</mark> <mark>Pandas</mark> <mark>Git / GitHub</mark></p>
+        </div>
+      </div>
+
+      <div class="awards">
+        <h2>Selected awards!</h2>
+        <ul class="rows">
+          <li data-cert="oracle" tabindex="0" role="button"><span>Oracle Certified Foundations Associate, Agentic AI</span><em>2026 &middot; View</em></li>
+          <li data-cert="claude" tabindex="0" role="button"><span>Claude course certificates (6)</span><em>Anthropic &middot; View</em></li>
+          <li><span>Hackathon Second Runner-Up, Jain University</span><em>2024</em></li>
+          <li data-cert="sih" tabindex="0" role="button"><span>Smart India Hackathon internal round, participation</span><em>2026 &middot; View</em></li>
+          <li data-cert="adobe" tabindex="0" role="button"><span>Adobe University Hackathon, participation</span><em>2026 &middot; View</em></li>
+          <li data-cert="python" tabindex="0" role="button"><span>Python course, GeeksforGeeks</span><em>Certificate &middot; View</em></li>
+          <li data-cert="microsoft" tabindex="0" role="button"><span>Fundamental AI Concepts, Microsoft</span><em>2024 &middot; View</em></li>
+          <li><span>Databricks ML Associate &amp; Professional &middot; IBM AI &amp; ML</span><em>Coursework</em></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ---------- PAGE 4: DOWNLOADS + CLASSIFIEDS ---------- -->
+    <section class="page last">
+      <h2 class="inverse block-head">Downloads!</h2>
+      <p class="big">Take the story with you. Everything in one place.</p>
+
+      <ul class="rows downloads">
+        <li><a href="resume.pdf" download><span>My resume</span><em>PDF &middot; Download &darr;</em></a></li>
+        <li><a href="https://github.com/Sarithashan" target="_blank" rel="noopener"><span>All my code on GitHub</span><em>Open &nearr;</em></a></li>
+        <li><a href="https://github.com/Sarithashan/ResearchMind-AI" target="_blank" rel="noopener"><span>ResearchMind AI repository</span><em>Open &nearr;</em></a></li>
+        <li><a href="https://www.linkedin.com/in/saritha-shanmugam-858706322/" target="_blank" rel="noopener"><span>Connect on LinkedIn</span><em>Open &nearr;</em></a></li>
+      </ul>
+
+      <h2 class="puzzle-head">The Puzzle Page</h2>
+      <div class="puzzles">
+      <div class="game">
+        <h3>Quality Inspector</h3>
+        <p>Fruit is rolling off the press. Judge as many as you can in 30 seconds. A wrong call costs a point.</p>
+        <p class="score">Score <b id="g-score">0</b> &middot; Time <b id="g-time">30</b>s &middot; Best <b id="g-best">0</b></p>
+        <div class="belt"><div id="g-fruit"></div></div>
+        <p id="g-msg" aria-live="polite">Press Start when you are ready.</p>
+        <div class="g-buttons">
+          <button id="g-start">Start</button>
+          <button id="g-fresh" disabled>Fresh (F)</button>
+          <button id="g-rotten" disabled>Rotten (R)</button>
+        </div>
+      </div>
+
+      <div class="game">
+        <h3>Jumbled Type</h3>
+        <p>The printer has mixed up the letters. Which AI or coding word is it?</p>
+        <p id="j-word" class="jumble"></p>
+        <input id="j-input" type="text" aria-label="Your answer" autocomplete="off" autocapitalize="off">
+        <p id="j-msg" aria-live="polite">Type the word and press Check.</p>
+        <p class="score">Solved <b id="j-score">0</b></p>
+        <div class="g-buttons"><button id="j-check">Check</button><button id="j-skip">Skip</button></div>
+      </div>
+
+      <div class="game inspire">
+        <h3>My Inspiration</h3>
+        <svg class="piano" viewBox="0 0 300 215" role="img" aria-label="Drawing of a piano with glowing notes" stroke="#161513" stroke-width="2"><rect x="30" y="10" width="240" height="140" fill="none"/><circle cx="60" cy="110" r="9" fill="#c2411f" opacity=".8"/><circle cx="75" cy="75" r="6" fill="#c2411f" opacity=".8"/><circle cx="62" cy="45" r="4" fill="#c2411f" opacity=".8"/><circle cx="132" cy="120" r="7" fill="#c2411f" opacity=".8"/><circle cx="140" cy="88" r="11" fill="#c2411f" opacity=".8"/><circle cx="128" cy="48" r="5" fill="#c2411f" opacity=".8"/><circle cx="204" cy="115" r="10" fill="#c2411f" opacity=".8"/><circle cx="220" cy="80" r="5" fill="#c2411f" opacity=".8"/><circle cx="206" cy="42" r="8" fill="#c2411f" opacity=".8"/><circle cx="250" cy="100" r="4" fill="#c2411f" opacity=".8"/><rect x="30" y="150" width="22" height="50" fill="#d6d0c3"/><rect x="54" y="150" width="22" height="50" fill="#d6d0c3"/><rect x="78" y="150" width="22" height="50" fill="#d6d0c3"/><rect x="102" y="150" width="22" height="50" fill="#d6d0c3"/><rect x="126" y="150" width="22" height="50" fill="#d6d0c3"/><rect x="150" y="150" width="22" height="50" fill="#d6d0c3"/><rect x="174" y="150" width="22" height="50" fill="#d6d0c3"/><rect x="198" y="150" width="22" height="50" fill="#d6d0c3"/><rect x="222" y="150" width="22" height="50" fill="#d6d0c3"/><rect x="246" y="150" width="22" height="50" fill="#d6d0c3"/><rect x="45" y="150" width="14" height="30" fill="#161513"/><rect x="69" y="150" width="14" height="30" fill="#161513"/><rect x="117" y="150" width="14" height="30" fill="#161513"/><rect x="141" y="150" width="14" height="30" fill="#161513"/><rect x="165" y="150" width="14" height="30" fill="#161513"/><rect x="213" y="150" width="14" height="30" fill="#161513"/><rect x="237" y="150" width="14" height="30" fill="#161513"/></svg>
+        <p><b>He Tongxue and HTX Studio</b>, a DIY team from Hangzhou, China, inspire me in tech. Their goal is to make fun and creative tech videos.</p>
+        <p class="deck">&ldquo;We Spent Three Years Building a Piano That Lets You See Music&rdquo;</p>
+        <p>Three years on one idea: that is the kind of patience and creativity I want in my own work.</p>
+        <div class="g-buttons"><a href="https://www.youtube.com/watch?v=esY3iS4l3Xs" target="_blank" rel="noopener">Watch the video &#8599;</a></div>
+      </div>
+      </div>
+
+      <div class="classified">
+        <h4>Classifieds</h4>
+        <p><b>WANTED:</b> internships and research projects in machine learning, NLP and agentic AI. Reliable student with two internships behind her. <b>Apply within.</b></p>
+        <p>sarithashanmugam6002@gmail.com<br>+91 8220689832</p>
+      </div>
+
+      <a class="ticker" href="mailto:sarithashanmugam6002@gmail.com" aria-label="Email me">
+        <div class="track">
+          <span><b>Email me</b> Let's build something together &#10033;</span>
+          <span><b>Email me</b> Let's build something together &#10033;</span>
+          <span><b>Email me</b> Let's build something together &#10033;</span>
+          <span><b>Email me</b> Let's build something together &#10033;</span>
+        </div>
+      </a>
+      <p class="foot">&copy; The Saritha Times, 2026</p>
+    </section>
+
+  </main>
+
+  <!-- page controls -->
+  <button class="back" id="back" aria-label="Previous page">&larr; Back</button>
+  <button class="turn" id="turn">Turn the page &rarr;</button>
+
+  <dialog id="viewer"><button id="viewer-close">Close &times;</button><div id="viewer-body"></div></dialog>
+<script src="certs.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
